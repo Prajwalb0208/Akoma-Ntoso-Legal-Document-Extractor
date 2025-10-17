@@ -37,27 +37,48 @@ This project provides a robust, hierarchical extraction pipeline for legal docum
 ## Example Output
 
 See the [Akoma Ntoso Example](http://akomantoso.info/) for canonical structure:
-<akomaNtoso> <act> <meta>...</meta> <body> <part><num>Part I</num><heading>...</heading> <chapter>...</chapter> <section>...</section> </part> <section><num>2</num><heading>...</heading></section> <article>...</article> ... </body> </act> </akomaNtoso> ```
-Requirements
-Claude Code v2+ (with custom plugin/agent support)
 
-Python 3.8+/Node.js for agent scripts if custom processing
+```xml
+<akomaNtoso>
+  <act>
+    <meta>...</meta>
+    <body>
+      <part>
+        <num>Part I</num>
+        <heading>...</heading>
+        <chapter>...</chapter>
+        <section>...</section>
+      </part>
+      <section>
+        <num>2</num>
+        <heading>...</heading>
+      </section>
+      <article>...</article>
+      ...
+    </body>
+  </act>
+</akomaNtoso>
+```
 
-PDF and DOCX input support enabled
+## Requirements
 
-Usage
-Place target legal files in your workspace.
+- Claude Code v2+ (with custom plugin/agent support)
+- Python 3.8+/Node.js for agent scripts if custom processing
+- PDF and DOCX input support enabled
 
-Open Claude Code terminal.
+## Usage
 
-Run /structure or as defined in your plugin command palette.
+1. Place target legal files in your workspace
+2. Open Claude Code terminal
+3. Run `/structure` or as defined in your plugin command palette
+4. Review output XMLs in `/output`
 
-Review output XMLs in /output.
+## Contributing
 
-Contributing
 Pull requests welcome—especially support for new document types, regional schemas, citations, cross-referencing, or language packs!
 
-License
+## License
+
 MIT or your preferred open-source license.
 
 Built with ❤️ and the Akoma Ntoso open legal data standard.
