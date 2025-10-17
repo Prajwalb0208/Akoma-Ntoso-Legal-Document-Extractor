@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(dir)",
+      "Bash(ls:*)",
+      "Bash(certutil:*)",
+      "Bash(powershell:*)",
+      "Bash(if not exist \".claude\\agents\" mkdir \".claude\\agents\")",
+      "Bash(mkdir -p \".claude/agents\")",
+      "Bash(if not exist \"output\" mkdir \"output\")",
+      "Bash(mkdir:*)",
+      "Bash(dir:*)",
+      "Bash(move \".claude\\agents\\structure_curated_constitution.xml\" \"output\"\" && move \".claudeagentsstructure_raw_constitution.xml\" \"output\"\")",
+      "Bash(move \".claude\\agents\\structure_raw_constitution.json\" \"output\"\" && move \".claudeagentsverification_report_constitution.md\" \"output\"\")",
+      "SlashCommand(/structure)",
+      "Bash(timeout 120 python:*)",
+      "Bash(move \".claude\\agents\\structure_raw_constitution.xml\" \"output\")",
+      "Bash(move \".claude\\agents\\structure_raw_constitution.json\" \"output\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

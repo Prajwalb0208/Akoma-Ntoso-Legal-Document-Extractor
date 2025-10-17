@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pyc
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code temporary files
+.claude/agents/parallel_chunks/
+.claude/agents/*.tmp
+.claude/agents/temp_*
+
+# Intermediate processing files
+output/Intermediate docs/
+output/Python scripts/
+*.tmp
+*.bak
+*_temp.xml
+*_temp.json
+
+# Logs
+*.log
+logs/
+*.out
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temporary files
+*.temp
+tmp/
+temp/
+output
+State Acts (Maharashtra)
+Central Acts
+output/
+State Acts (Maharashtra)/
+Central Acts/
+Constitution of india
+extract_structure.py
+merge_parallel_results.py
+parallel_structure_processor.py
+parallel_coordinator.py

@@ -1,0 +1,11 @@
+{
+  "name": "meta-marketplace",
+  "owner": { "name": "Prajwal B" },
+  "plugins": [
+    {
+      "name": "meta-plugin",
+      "source": "./meta-plugin",
+      "description": "Legal document metadata extraction, verification, and curation command with agents for Claude."
+    }
+  ]
+}

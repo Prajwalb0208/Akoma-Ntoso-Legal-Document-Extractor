@@ -1,0 +1,8 @@
+{
+  "name": "meta-plugin",
+  "description": "Extract, verify, and curate metadata from legal PDFs using pipeline of AI agents with a single slash command.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name"
+  }
+}
